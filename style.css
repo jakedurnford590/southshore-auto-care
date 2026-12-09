@@ -1,0 +1,564 @@
+
+/* GENERAL WEBSITE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #DCEAF7;
+    color: #172B45;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* HEADER AND NAVIGATION */
+
+header {
+    background-color: #172B45;
+    color: white;
+    padding: 20px 6%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+header h2 {
+    margin: 0;
+    color: #e0ec2e;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #e0ec2e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e0ec2e;
+}
+
+/* MAIN PAGE LAYOUT */
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+/* HOMEPAGE HERO SECTION */
+
+#home {
+    background: linear-gradient(
+        135deg,
+        #091438,
+        #496d9c
+    );
+
+    color: #e0ec2e;
+    padding: 70px 40px;
+    border-radius: 16px;
+}
+
+#home h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    max-width: 650px;
+}
+
+#home p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+#home a {
+    display: inline-block;
+    background-color: #284b79;
+    color: #e0ec2e;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#home a:hover {
+    background-color: #284b79;
+}
+
+/* SERVICES, ABOUT AND CONTACT */
+
+#services,
+#about,
+#contact {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    color: #172B45;
+}
+
+#services h3 {
+    color: #284b79;
+    margin-bottom: 5px;
+}
+
+#services p {
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #172B45;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* SMALLER SCREENS */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #home {
+        padding: 40px 25px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    #services,
+    #about,
+    #contact {
+        padding: 20px;
+    }
+}
+
+
+/* DAY 3 - SERVICE GRID LAYOUT */
+
+.services-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+
+    margin-top: 24px;
+}
+
+
+/* INDIVIDUAL SERVICE CARDS */
+
+.service-card {
+    background-color: #F4F7FB;
+
+    border: 1px solid #000000;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    min-width: 0;
+}
+
+/* SERVICE NUMBERS */
+
+.service-number {
+    display: inline-block;
+
+    color: #176B77;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 16px;
+}
+
+/* SERVICE HEADINGS */
+
+#services .service-card h3 {
+    margin: 0 0 10px;
+
+    color: #176B77;
+}
+
+/* SERVICE DESCRIPTIONS */
+
+#services .service-card p {
+    margin: 0;
+
+    line-height: 1.6;
+}
+
+
+/* SERVICE CARD ANIMATION */
+
+.service-card {
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 8px 20px
+                rgba(0, 0, 0, 0.10);
+}
+
+/* RESPECT REDUCED MOTION SETTINGS */
+
+@media (prefers-reduced-motion: reduce) {
+    .service-card {
+        transition: none;
+    }
+
+    .service-card:hover {
+        transform: none;
+    }
+}
+
+
+/* TABLET LAYOUT */
+
+@media (max-width: 900px) {
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 600px) {
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 20px;
+    }
+
+}
+
+
+/* DAY 4 - HEADER BRANDING */
+
+header .brand {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header .brand span {
+    color: #F5F518;
+}
+
+/* HERO - TWO COLUMN LAYOUT */
+
+.hero-layout {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+    gap: 36px;
+    align-items: center;
+}
+
+/* HERO TEXT */
+
+#home .hero-copy h1 {
+    color: white;
+    font-size: clamp(32px, 4vw, 50px);
+    line-height: 1.15;
+    margin-top: 12px;
+}
+
+#home .hero-copy h1 span {
+    color: #F5F518;
+}
+
+#home .hero-copy p {
+    color: #E1E9F1;
+    font-size: 17px;
+}
+
+#home .hero-copy .hero-eyebrow {
+    color: #F5F518;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* HERO BUTTONS */
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#home .btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+#home .btn-primary {
+    background-color: #F5F518;
+    color: #10253D;
+}
+
+#home .btn-secondary {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+#home .btn-primary:hover {
+    background-color: #E0E000;
+}
+
+#home .btn-secondary:hover {
+    background-color: #FFFFFF;
+    color: #10253D;
+}
+
+#home .btn:focus-visible {
+    outline: 3px solid #F5F518;
+    outline-offset: 4px;
+}
+
+
+/* HERO PHOTOGRAPH */
+
+.hero-image {
+    min-width: 0;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 800px) {
+
+    .hero-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header .brand {
+        font-size: 19px;
+    }
+
+    #home .hero-copy h1 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* DAY 5 - PRICE ESTIMATOR */
+
+#estimate {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.estimate-card {
+    max-width: 550px;
+    background-color: #F4F7FB;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #DCE5EF;
+}
+
+/* DROPDOWN LABELS */
+
+.estimate-card label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #10253D;
+}
+
+/* DROPDOWN MENUS */
+
+.estimate-card select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #A3B4C6;
+    border-radius: 6px;
+    background-color: white;
+    color: #10253D;
+    font-size: 16px;
+}
+
+/* CALCULATE BUTTON */
+
+#calculate-price {
+    background-color: #F5F518;
+    color: #10253D;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#calculate-price:hover {
+    background-color: #E2E200;
+}
+
+/* ESTIMATED PRICE */
+
+#price-result {
+    font-size: 22px;
+    font-weight: bold;
+    color: #176B77;
+    margin-top: 25px;
+}
+
+/* SMALL PRINT */
+
+.estimate-note {
+    font-size: 13px;
+    color: #526477;
+}
+
+/* MOBILE STYLING */
+
+@media (max-width: 600px) {
+    #estimate {
+        padding: 24px;
+    }
+
+    .estimate-card {
+        padding: 18px;
+    }
+
+    #calculate-price {
+        width: 100%;
+    }
+}
+
+
+/* DAY 6 - CONTACT FORM */
+
+#contact-form {
+    max-width: 550px;
+    margin-top: 25px;
+}
+
+/* FORM LABELS */
+
+#contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #10253D;
+}
+
+/* TEXT FIELDS */
+
+#contact-form input,
+#contact-form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #A3B4C6;
+    border-radius: 8px;
+    font: inherit;
+    color: #10253D;
+    background-color: #FFFFFF;
+}
+
+/* FOCUSED FIELD */
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+    outline: 2px solid #176B77;
+    outline-offset: 2px;
+}
+
+/* SUBMIT BUTTON */
+
+#contact-form button {
+    background-color: #F5F518;
+    color: #10253D;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#contact-form button:hover {
+    background-color: #E2E200;
+}
+
+/* FORM FEEDBACK */
+
+#form-feedback {
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+.form-error {
+    color: #B42318;
+}
+
+.form-success {
+    color: #176B77;
+}
+
+.form-note {
+    color: #526477;
+    font-size: 13px;
+}
